@@ -25,7 +25,7 @@ Md. Nahid Hasan 1620847042<br/>
 1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .&nbsp;3<br/>
 1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
 1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . &nbsp;4<br/>
-1.5 Risk Denition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
+1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
 
 **2 Overall Description. . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . 4**<br/>
 2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
@@ -54,7 +54,7 @@ Rahman) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 **3.2 Non-Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . .10**<br/>
 3.2.1 Safety Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .10<br/>
 3.2.2 Industry Standards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11<br/>
-3.2.3 Conguration Management Process . . . . . . . . . . . . . . . . . . . .11<br/>
+3.2.3 Configuration Management Process . . . . . . . . . . . . . . . . . . . .11<br/>
 
 **4 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .12**<br/>
 
@@ -75,7 +75,7 @@ book tickets and hotels.<br/>
 The concept of this system is to provide easier accessibility and possible
 options while encouraging clients to use the endorsed product, by offering simple
 and effective site navigation, discounts, and so forth. The site not only allows
-the customer to purchase airway tickets but also oers various hotel reservations
+the customer to purchase airway tickets but also others various hotel reservations
 [1] in the specific location that the user is planning to stay.
 
 
@@ -114,11 +114,11 @@ in section 3.<br/>
 Above all, the main purpose is to provide a comfortable user experience
 along with the best available pricing.
 
-**1.5 Risk Definition**<br/>
+**1.5 Risk Definition**<br/>
 There can be a risk to the quality of airways. Low quality of airways, low
 qualification of 
 flight crews or pilots, poor navigation system and tools can
-make users dissatisfieded and frustrated.<br/>
+make users dissatisfied and frustrated.<br/>
 The risk of the quality of the hotel is also a crucial part. Poor hotel service
 and poor room quality can disappoint users.
 
@@ -141,22 +141,22 @@ have experience in online shopping or service.<br/>
 these, the admin won't be able to perform. They also need to be skillful in
 some programming languages for building web pages.<br/>
 • They must have experience in any type of management skills.<br/>
-• They must know how to x bugs while changing or adding any features.
+• They must know how to fix bugs while changing or adding any features.
 Even they must have the knowledge to add or remove any features.<br/>
 • They must possess proper communication skills or a least have customer
 servicing experience.<br/>
 
 **2.2 User Needs**<br/>
-For General Users:<br/>
+**For General Users:**<br/>
 • Any type of device (i.e. laptop, mobile, etc.)<br/>
 • Browser (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, etc.)<br/>
 • Internet Facility<br/>
 • Credit Card<br/>
 • Knowledge of Browsing Website<br/>
 
-For Admin:<br/>
+**For Admin:**<br/>
 • Any type of device (i.e. laptop, mobile, etc.)<br/>
-• Browser (Google Chrome, Mozilla rebox, Microsoft Edge, Safari, etc.)<br/>
+• Browser (Google Chrome, Mozilla Firefox, Microsoft Edge, Safari, etc.)<br/>
 • Internet Facility<br/>
 • Any Management Skill<br/>
 • Good at Communication Skill<br/>
@@ -171,9 +171,9 @@ Furthermore, with Mozilla Firefox being one of the most used browsers in the
 world, the primary derivative is to prioritize optimum compatibility and efficient
 optimization procedure towards the usage of the specified browser.
 
-**2.4 Constraints**<br/>
+**2.4 Constraints Specific**<br/>
 The difficulties in developing such a system include the virtualization of airways
-and hotel service for a specific country. The user might wish to visit somewhere
+and hotel service for a specific country. The user might wish to visit somewhere
 which is not present in the system database. Thus, the addition of locations,
 airways, and hotel reservations can be challenging for an admin to fulfill the
 user's request, especially when the demand for such a trip to those countries is
@@ -196,8 +196,7 @@ web-server, with proper internet connection allowing to perform all communicatio
 **3 Requirements**<br/>
 **3.1 Functional Requirements (in User Stories format)**<br/>
 **3.1.1 Book a Flight (by Shahriar Rahman)**<br/>
-**• User Story:** As a user, I need an option to book a 
-ight, so that I
+**• User Story:** As a user, I need an option to book a flight, so that I
 can travel to my desired destination.<br/>
 **• Confirmation:** Given that a customer has successfully logged in to the
 website,<br/>
@@ -346,7 +345,7 @@ This ensures the user can keep track of purchases.<br/>
 **• Quality:** The quality of security will be properly monitored and handled.
 General user data will be recorded inside a database.
 Moreover, the information of the admins will also be stored in a separate
-database for better organization of sensitive data. This gives better safety
+database for better organisation of sensitive data. This gives better safety
 assurance of users having access to admin information and vice-versa.<br/>
 **• Reliability:** Customer information in the database will have two unique
 keys, username, and password making it more reliable for the users' safety
@@ -365,13 +364,13 @@ covered according to the source code.<br/>
 **3.2.2 Industry Standards:**<br/>
 **• Traceability:** In software engineering, Traceability is the process of
 tracking the working process items of our system. In our website, tracing
-the location of the customers in the airlines and hotels which specifies the
+the location of the customers in the airlines and hotels which specifies the
 service provided by the airlines and hotels to the customers.<br/>
 **• Consistency:** The website's consistency depends on the performance of
 the website. Our website will be given proper feedback at runtime for
 all the users. If the customers send a request to the website, it will give
 feedback within a moderate time.<br/>
-**• Number of Specic Descriptions for Safety System:** It is necessary
+**• Number of Specific Descriptions for Safety System:** It is necessary
 to take proper safety assurance tests to the airlines and hotels which keep
 the image of our services bright.<br/>
 
@@ -382,7 +381,7 @@ ability to automatically update data is needed in the system. Any changes
 to the work products of the system under configuration management are
 tracked and controlled. The system informs about the status and content
 of software baselines to the affected users.<br/>
-**• Number of Specic Descriptions for Safety System:** There are
+**• Number of Specific Descriptions for Safety System:** There are
 safety assurance tests maintained every 6 months.<br/>
 
 **4 Conclusion**<br/>
@@ -398,11 +397,11 @@ SPECIFICATION, p1<br/>
 [2] Jeffrey David HASSELO, 2015, COMPUTER-IMPLEMENTED METHOD
 AND SYSTEM FOR OPTIMIZING TRAVEL SPECIFICATIONS USING MATHEMATICAL
 COMBINATIONS, p2<br/>
-[3] Mike Ward, 2004, EMV Integrated Circuit Card Specications for Payment
+[3] Mike Ward, 2004, EMV Integrated Circuit Card Specifications for Payment
 Systems, v4.1 b3<br/>
 [4] Mukaddim Pathan, 2008, Internetworking of Content Delivery Networks through
 Peering, p7<br/>
-[5] madhurihammad, 2020, Software Requirement Specication (SRS) Format, s6<br/>
+[5] madhurihammad, 2020, Software Requirement Specification (SRS) Format, s6<br/>
 [6] Md Abdullah Al Mamun and Jorgen Hansson, 2011, Review and Challenges of
 Assumptions in Software Development, p2<br/>
 
