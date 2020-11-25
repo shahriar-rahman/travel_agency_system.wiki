@@ -20,43 +20,42 @@ Md. Nahid Hasan 1620847042<br/>
 
 **Contents**<br/>
 
-**1 Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . . . . . . . 3**<br/>
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . &nbsp;3<br/>
-1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .&nbsp;3<br/>
-1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . &nbsp;4<br/>
-1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
+**1 Introduction**<br/>
+1.1 Purpose<br/>
+1.2 Intended Audience<br/>
+1.3 Intended Use<br/>
+1.4 Product Scope<br/>
+1.5 Risk Definition<br/>
 
-**2 Overall Description. . . . . . . . . . . . . . . . . . . . . . . . . . . .  . . . . . . . . 4**<br/>
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . 4<br/>
-2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .5<br/>
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .6<br/>
-2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .6<br/>
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .&nbsp;6<br/>
+**2 Overall Description**<br/>
+2.1 User Classes and Characteristics<br/>
+2.2 User Needs<br/>
+2.3 Operating Environment<br/>
+2.4 Constraints<br/>
+2.5 Assumptions<br/>
 
-**3 Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7**<br/>
-**3.1 Functional Requirements (in User Stories format) . . . . . . . . 7**<br/>
-3.1.1 Book a Flight (by Shahriar Rahman) . . . . . . . . . . . .  . . . . . . . . 7<br/>
-3.1.2 Reserve a Hotel Room (by Shahriar Rahman) . . . . . . . . . . . . 7<br/>
-3.1.3 Credit Card Payment System (by Shahriar Rahman) . . . . . . .7<br/>
-3.1.4 Automated Assistance (by Shahriar Rahman) . . . . . . . . . . . . 8<br/>
-3.1.5 Available Airways pop-ups on Home Page (by Shahriar<br/>
-Rahman) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .8<br/>
-3.1.6 Contact Admin (by Md. Hasibur Rahman Fahim) . . . . . . . . . 8<br/>
-3.1.7 Cancel Booked Flights (by Md. Hasibur Rahman Fahim) . . .8<br/>
-3.1.8 Suggest a Flight (by Md. Hasibur Rahman Fahim) . . . . . . . . 9<br/>
-3.1.9 Location-Based Search (by Shazzadur Rahman) . . . . . . . . . .9<br/>
-3.1.10 Cancel a Reservation (by Shazzadur Rahman) . . . . . . . . . . .9<br/>
-3.1.11 Rating System (by Shazzadur Rahman) . . . . . . . . . . . . . . . . 9<br/>
-3.1.12 Discount System (by Md. Nahid Hasan) . . . . . . . . . . . . . . . 10<br/>
-3.1.13 Suggest a Hotel (by Md. Nahid Hasan) . . . . . . . . . . . . . . . .10<br/>
-3.1.14 Purchase History (by Md. Nahid Hasan) . . . . . . . . . . . . . . .10<br/>
-**3.2 Non-Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . .10**<br/>
-3.2.1 Safety Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .10<br/>
-3.2.2 Industry Standards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11<br/>
-3.2.3 Configuration Management Process . . . . . . . . . . . . . . . . . . . .11<br/>
+**3 Requirements**<br/>
+**3.1 Functional Requirements (in User Stories format)**<br/>
+3.1.1 Book a Flight (by Shahriar Rahman)<br/>
+3.1.2 Reserve a Hotel Room (by Shahriar Rahman)<br/>
+3.1.3 Credit Card Payment System (by Shahriar Rahman)<br/>
+3.1.4 Automated Assistance (by Shahriar Rahman)<br/>
+3.1.5 Available Airways pop-ups on Home Page (by Shahriar Rahman)<br/>
+3.1.6 Contact Admin (by Md. Hasibur Rahman Fahim)<br/>
+3.1.7 Cancel Booked Flights (by Md. Hasibur Rahman Fahim)<br/>
+3.1.8 Suggest a Flight (by Md. Hasibur Rahman Fahim)<br/>
+3.1.9 Location-Based Search (by Shazzadur Rahman)<br/>
+3.1.10 Cancel a Reservation (by Shazzadur Rahman)<br/>
+3.1.11 Rating System (by Shazzadur Rahman)<br/>
+3.1.12 Discount System (by Md. Nahid Hasan)<br/>
+3.1.13 Suggest a Hotel (by Md. Nahid Hasan)<br/>
+3.1.14 Purchase History (by Md. Nahid Hasan)<br/>
+**3.2 Non-Functional Requirements**<br/>
+3.2.1 Safety Requirements<br/>
+3.2.2 Industry Standards<br/>
+3.2.3 Configuration Management Process<br/>
 
-**4 Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .12**<br/>
+**4 Conclusion**<br/>
 
 
 <br/><br/>
