@@ -1,7 +1,9 @@
+## Coding Standards for Travel Agency System
+
 **i. Proper Code Indentation:** <br/>
 Avoid using tab if possible. Using 4 spaces instead is advised. This will increase the readability of the code. <br/>
 **ii. Regular Naming conventions across the code:** <br/>
-	This includes all variable names. It needs to have a clear meaning. **For example:** a variable describing about date can be assigned as $date. This will make everything clear and concise. <br/>
+	This includes all variable names. It needs to have a clear meaning. This will make everything clear and concise. <br/> **For example:** a variable describing about date can be assigned as $date.  <br/>
 **iii. Code comments:** <br/>
 	Place code comments whenever needed. If it is self-explanatory, avoid commenting as it would make things messier if every single unit have a description. <br/>
 **iv. Camel case for multiple word variables:**  <br/>
