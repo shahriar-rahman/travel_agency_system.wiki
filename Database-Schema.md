@@ -1,1 +1,1 @@
-(https://github.com/shahriar-rahman/travel_agency_system/blob/main/Documentation/Database-Schema-Diagram.JPG)[Database Schema Diagram](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Documentation/Database-Schema.pptx)
+![Database Schema Diagram](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Documentation/Database-Schema-Diagram.JPG)(https://github.com/shahriar-rahman/travel_agency_system/blob/main/Documentation/Database-Schema.pptx)
