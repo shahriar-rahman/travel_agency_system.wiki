@@ -1,1 +1,2 @@
 ## Welcome to the Travel Agency system wiki!![Travel Agency](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Photos/TravelAgencyHome.jpg)
+<br/>This Website is designed to describe the convenience of the customer while traveling from point A to point B and further feasibility of staying on a particular hotel of a user's preference.
