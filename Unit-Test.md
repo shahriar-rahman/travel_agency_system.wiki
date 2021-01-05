@@ -9,7 +9,7 @@ One is with Unit testing while other is with Feature testing. Unit testing allow
 **Feature Testing**<br/>
 Feature testing enables us to test the code base.<br/>
 
-**Example of basic Testing Class**<br/>
+**Example of Basic Testing Class**<br/>
 Laravel will create a basic test class that would look like this:<br/>
 ![Basic Testing Class](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Photos/Example%20of%20basic%20Testing%20Class.JPG)
 <br/><br/>
