@@ -9,3 +9,7 @@ Installation Procedure:<br/>
 Similarly, follow the link which consists of the official documentation of phpDox.<br/>
 [Installation Steps](https://phpdox.net/documentation.html)
 <br/><br/>
+**Source Code Documentation Example using phpDocumentor:**<br/>![index.php](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Photos/phpDoc1.JPG)
+![company.php](https://github.com/shahriar-rahman/travel_agency_system/blob/main/Photos/phpDoc2.JPG)
+
+
